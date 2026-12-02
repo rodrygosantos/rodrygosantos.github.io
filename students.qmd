@@ -8,7 +8,6 @@ I am always keen to supervise highly motivated students in the broad area of [in
 
 ### PhD students
 
-- Bruno Laporais Pereira
 - Leandro Augusto Lacerda Campos
 - Rafael Glater da Cruz Machado
 
@@ -24,6 +23,8 @@ I am always keen to supervise highly motivated students in the broad area of [in
 
 ### PhD students
 
+- Bruno Laporais Pereira (PhD, 2026)\
+ [On sampling reliability in offline recommender evaluation](#)
 - Ramon Pereira Lopes (PhD, 2017 --- 1st advisor: [Renato Assunção](http://homepages.dcc.ufmg.br/~assuncao/))\
  [Similarity-enhanced collaborative filtering](http://hdl.handle.net/1843/ESBF-ANWNLQ)
 
