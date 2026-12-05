@@ -5,6 +5,7 @@ title: "Service"
 ## 2027
 
 - Program Committee co-chair of RecSys 2027
+- Senior Program Committee member of SIGIR 2027
 
 ## 2026
 
