@@ -6,13 +6,14 @@ title: "Service"
 
 - Program Committee co-chair of RecSys 2027
 - Senior Program Committee member of SIGIR 2027
+- Steering Committee member of RecSys
 
 ## 2026
 
 - Editorial Board member of ACM Transactions on Information Systems
 - Editorial Board member of Found. and Trends in Information Retrieval
 - Senior Program Committee member of ECIR 2025
-- Senior Program Committee member of SIGIR 2025
+- Senior Program Committee member of SIGIR 2026
 - Short Paper Program Committee co-chair of WSDM 2026
 - Steering Committee member of RecSys
 
